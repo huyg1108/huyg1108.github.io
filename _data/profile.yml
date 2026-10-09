@@ -36,20 +36,13 @@ portrait_url: /assets/images/photos/my_face_lol.webp
 #   Photo by my friend when we were hanging out in the city. I look like I'm plotting something, but actually, I'm just trying to find the best angle for the photo.
 
 education:
-# - name: ???????
-#   # logo: /assets/images/badges/rmit-logo.webp
-#   position: >- 
-#     School of Computing Technologies <br/>
-#     PhD in Computer Science <br/>
-#   date: (I haven't decided yet) - ???
-
 - name: University of Science, VNU Ho Chi Minh City
   logo: /assets/images/badges/hcmus-logo.webp
   dark_invert: true
   position: >- 
     Department of Knowledge Engineering <br/>
     Bachelor in Information Technology <br/>
-  date: Sep. 2022 - Oct. 2026
+  date: Sep. 2022 - Sep. 2026
 
 - name: Le Hong Phong High School for the Gifted, Ho Chi Minh City
   logo: /assets/images/badges/lhp-logo.webp
@@ -62,7 +55,7 @@ experience:
   logo: /assets/images/badges/hcmus-logo.webp
   dark_invert: true
   position: Research Student
-  date: Mar. 2024 - Present
+  date: Mar. 2024 - Sep. 2026
 
 # awards:
 # - name: Academic Merit Scholarship in 5 semesters
