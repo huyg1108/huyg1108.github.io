@@ -3,10 +3,10 @@ secondary_name: ""
 navbar_name: ""
 
 positions:
-- name: Graduated Student
-- name: VNU-HCM University of Science
-  logo: /assets/images/badges/hcmus-logo.webp
-  dark_invert: true
+- name: Independent
+# - name: VNU-HCM University of Science
+#   logo: /assets/images/badges/hcmus-logo.webp
+#   dark_invert: true
 
 
 email: "tghuy1108@email.com"
