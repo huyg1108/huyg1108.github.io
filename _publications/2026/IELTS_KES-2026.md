@@ -20,5 +20,6 @@ authors:
   - Huy Tien Nguyen
   - Tung Le
 links:
+  Paper: https://doi.org/10.1016/j.procs.2026.09.220
   Code: https://github.com/leduygit/aes-llm-augmentation
 ---

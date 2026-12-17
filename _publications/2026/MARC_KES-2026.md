@@ -19,6 +19,7 @@ authors:
   - Huy Tien Nguyen
   - Tung Le
 links:
+  Paper: https://doi.org/10.1016/j.procs.2026.09.193
   Code: https://github.com/huyg1108/marc
   # Unsplash: https://unsplash.com/photos/sliced-in-half-pineapple--_PLJZmHZzk
 ---
